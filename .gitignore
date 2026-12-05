@@ -1,0 +1,18 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+
+# Local map artwork and launch files
+/Assets/LocalPreview/
+/Assets/LocalPreview.meta
+/Open-LC-Map.cmd
+/이전파일목록.md
