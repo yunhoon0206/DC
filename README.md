@@ -1,4 +1,4 @@
-# LC Map
+# Dawn Compass
 
 Unity 6000.6.0f1에서 프로젝트를 열고 `Assets/Scenes/Village.unity`, `School.unity`, `School_Internal.unity`를 확인할 수 있습니다.
 
